@@ -1,5 +1,5 @@
 <ul>
-<li>[Bienvenida](https://github.com/Josee9988/Im-In-List-FrontEnd/wiki)</li>
+<liBienvenida</li>
 <li>Usuarios de la aplicación
     <ul>
       <li>Usuario gratuito</li>
