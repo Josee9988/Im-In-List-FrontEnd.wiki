@@ -5,7 +5,7 @@
 ***
 En esta documentación se va a poder encontrar diferentes parámetros y/o usuarios para acceder a las diferentes zonas de la aplicación.
 
-Esta aplicación está desarrollada para pueda ser utilizada por 4 usuarios diferentes
+Esta aplicación está desarrollada para pueda ser utilizada por **4 tipos de usuarios** diferentes.
 
 | Usuario gratuito  | Usuario registrado  | Usuario premium | Usuario administrador |
 |---|---|---|---|
