@@ -7,5 +7,7 @@
       <li>Usuario premium</li>
       <li>Usuario administrador</li>
     </ul>
-</li>>Guía API</li><li>Interfaces</li>
+</li>
+<li>Guía API</li>
+<li>Interfaces</li>
 </ul>
