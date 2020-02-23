@@ -1,5 +1,5 @@
 <ul>
-<li>Bienvenida<ul>
+<li>Bienvenida</li>
 <li>Usuarios de la aplicación
     <ul>
       <li>Usuario gratuito</li>
